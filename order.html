@@ -1,0 +1,115 @@
+<!doctype html>
+<html lang="uk">
+  <head>
+    <meta charset="utf-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1">
+    <title>Замовлення | Sushi</title>
+    <meta name="description" content="Оформлення доставки Sushi: суші, роли, сети, піца, самовивіз і швидке підтвердження замовлення.">
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;600;700;800;900&display=swap" rel="stylesheet">
+    <link rel="stylesheet" href="styles.css">
+  </head>
+  <body>
+    <div class="top-strip">
+      <div class="top-strip-inner">
+        <span>Доставка від 40 хв</span>
+        <span>Самовивіз -10%</span>
+      </div>
+    </div>
+
+    <header class="site-header">
+      <nav class="nav" aria-label="Головна навігація">
+        <a class="brand" href="index.html"><span class="brand-mark">S</span><span>Sushi</span></a>
+        <div class="nav-links">
+          <a href="menu.html">Меню</a>
+          <a href="about.html">Про нас</a>
+          <a href="order.html" aria-current="page">Замовлення</a>
+          <a href="contact.html">Контакти</a>
+        </div>
+        <div class="header-actions">
+          <a class="phone-link" href="tel:+380000000000">+380 00 000 00 00</a>
+          <a class="button" href="menu.html">Меню</a>
+        </div>
+      </nav>
+    </header>
+
+    <main>
+      <section class="section split">
+        <div>
+          <p class="eyebrow">Delivery order</p>
+          <h1>Оформіть доставку суші за хвилину.</h1>
+          <p class="lead">Виберіть позиції з меню, залиште телефон і адресу. Оператор підтвердить суму, час доставки та спосіб оплати.</p>
+          <div class="info-grid">
+            <article class="info-card">
+              <h3>1. Меню</h3>
+              <p>Обираєте сет, роли, піцу або комбо.</p>
+            </article>
+            <article class="info-card">
+              <h3>2. Адреса</h3>
+              <p>Вказуєте доставку або самовивіз.</p>
+            </article>
+            <article class="info-card">
+              <h3>3. Дзвінок</h3>
+              <p>Ми підтверджуємо замовлення телефоном.</p>
+            </article>
+          </div>
+        </div>
+
+        <div class="form-card">
+          <form class="form">
+            <div class="field">
+              <label for="name">Ім'я</label>
+              <input id="name" name="name" autocomplete="name" placeholder="Ваше ім'я">
+            </div>
+            <div class="field">
+              <label for="phone">Телефон</label>
+              <input id="phone" name="phone" autocomplete="tel" placeholder="+380">
+            </div>
+            <div class="field">
+              <label for="delivery-type">Отримання</label>
+              <select id="delivery-type" name="delivery-type">
+                <option>Доставка кур'єром</option>
+                <option>Самовивіз</option>
+                <option>Уточнити по телефону</option>
+              </select>
+            </div>
+            <div class="field">
+              <label for="address">Адреса доставки</label>
+              <input id="address" name="address" autocomplete="street-address" placeholder="Вулиця, будинок, квартира">
+            </div>
+            <div class="field">
+              <label for="payment">Оплата</label>
+              <select id="payment" name="payment">
+                <option>Карткою кур'єру</option>
+                <option>Готівкою</option>
+                <option>Онлайн після підтвердження</option>
+              </select>
+            </div>
+            <div class="field">
+              <label for="message">Замовлення</label>
+              <textarea id="message" name="message" placeholder="Наприклад: Gold Set, Philadelphia Luxe, Pizza Tokyo"></textarea>
+            </div>
+            <button class="button full" type="submit">Підтвердити замовлення</button>
+          </form>
+        </div>
+      </section>
+    </main>
+
+    <div class="mobile-order">
+      <span>Швидке замовлення</span>
+      <a class="button" href="tel:+380000000000">Дзвінок</a>
+    </div>
+
+    <footer class="footer">
+      <div class="footer-inner">
+        <span>Sushi - доставка суші та піци</span>
+        <div class="footer-links">
+          <a href="index.html">Головна</a>
+          <a href="menu.html">Меню</a>
+          <a href="contact.html">Контакти</a>
+        </div>
+      </div>
+    </footer>
+  </body>
+</html>
